@@ -8,7 +8,7 @@ const Layout = () => {
         <div>
             {/* navbar  */}
             <Navbar></Navbar>
-            <div>
+            <div className='h-screen'>
                 <Outlet></Outlet>
             </div>
             {/* footer */}

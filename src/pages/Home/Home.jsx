@@ -1,9 +1,10 @@
 import React from 'react';
+import TodoList from '../../Components/TodoList/TodoList';
 
 const Home = () => {
     return (
         <div>
-            Tthis is Home pages
+            <TodoList></TodoList>
         </div>
     );
 };
